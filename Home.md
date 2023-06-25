@@ -1,0 +1,2 @@
+Welcome to the testingforassignment2023 wiki!
+I'm making a educational computer spelling game. It will store user data to print a high score for each user, and have a level system going up to level 3. Once you finish a level, the programme will display all the answers and show which were correct and incorrect. The incorrect answers will also provide a correct answer next to it. 
